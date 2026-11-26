@@ -1,0 +1,18 @@
+{
+    "timestamp": "2026-11-23T03:31:48.071803",
+    "severity": "CRITICAL EMERGENCY",
+    "risk_score": 108.4,
+    "risk_classification": "CRITICAL - EXPANDING PLUME",
+    "mangrove_reserve_impacted": true,
+    "settlements_at_risk": [
+        "Bonny Fishing Port Alpha"
+    ],
+    "metocean_conditions": {
+        "wind_speed_ms": 1.26,
+        "wind_dir_deg": 277.0,
+        "current_speed_ms": 0.0,
+        "current_dir_deg": 90.0,
+        "source": "Open-Meteo Live Atmospheric & Marine Feed"
+    },
+    "action_required": "Immediate dispatch of containment barge and notification of Zonal Inspectorate."
+}

@@ -1,0 +1,18 @@
+{
+    "timestamp": "2026-11-23T14:59:50.627548",
+    "severity": "CRITICAL EMERGENCY",
+    "risk_score": 108.4,
+    "risk_classification": "CRITICAL - EXPANDING PLUME",
+    "mangrove_reserve_impacted": true,
+    "settlements_at_risk": [
+        "Custom Regional Asset / Settlement"
+    ],
+    "metocean_conditions": {
+        "wind_speed_ms": 4.05,
+        "wind_dir_deg": 204.0,
+        "current_speed_ms": 1.4,
+        "current_dir_deg": 90.0,
+        "source": "Open-Meteo Live Atmospheric & Marine Feed"
+    },
+    "action_required": "Immediate dispatch of containment barge and notification of Zonal Inspectorate."
+}

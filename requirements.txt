@@ -1,0 +1,17 @@
+streamlit>=1.30.0
+streamlit-folium>=0.15.0
+geopandas>=0.14.0
+rasterio>=1.3.9
+rioxarray>=0.15.0
+shapely>=2.0.2
+pystac-client>=0.7.5
+planetary-computer>=1.0.0
+matplotlib>=3.8.0
+pandas>=2.1.0
+requests>=2.31.0
+sqlalchemy
+supabase
+psycopg2-binary
+
+
+

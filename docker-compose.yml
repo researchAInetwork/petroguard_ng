@@ -1,0 +1,12 @@
+services:
+  petroguard-app:
+    build: .
+    container_name: petroguard-ng-command-center
+    restart: always
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./outputs:/app/outputs
+    environment:
+      - STREAMLIT_SERVER_HEADLESS=true
+      - STREAMLIT_SERVER_ENABLE_CORS=false
